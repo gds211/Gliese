@@ -1097,7 +1097,7 @@ const selectToken = (picked: string | TokenObj) => {
         <div className="w-full mt-4">
           <Button
             size="lg"
-            className="w-full text-base font-semibold tracking-wide bg-logoBeige text-logoBlue hover:bg-logoBeige/90"
+            className="w-full text-base font-semibold tracking-wide bg-logoBeige text-blue-600 hover:bg-logoBeige/90"
             disabled={
               isConnected && (
                 !sellAmount ||
