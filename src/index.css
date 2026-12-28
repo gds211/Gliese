@@ -45,6 +45,10 @@ All colors MUST be HSL.
     --glow-cosmic: 0 0 30px hsl(15 100% 65% / 0.4);
     --glow-accent: 0 0 20px hsl(270 100% 70% / 0.3);
 
+    /* Gliese logo brand colors */
+    --logo-beige: 57 100% 91%;
+    --logo-blue: 218 93% 18%;
+
     --sidebar-background: 0 0% 98%;
 
     --sidebar-foreground: 240 5.3% 26.1%;
@@ -91,6 +95,10 @@ All colors MUST be HSL.
     --border: 240 15% 15%;
     --input: 240 15% 15%;
     --ring: 15 100% 65%;
+
+    /* Gliese logo brand colors */
+    --logo-beige: 57 100% 91%;
+    --logo-blue: 218 93% 18%;
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;

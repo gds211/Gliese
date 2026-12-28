@@ -145,7 +145,8 @@ export async function performSwap(args: SwapArgs, options?: SwapOptions) {
       functionName,
       args: [trade, address, FEE_BPS],
       value,
-    });
+      // viem cannot narrow `value` across the union of function names
+    } as any);
   } catch (e: any) {
     const msg = (e?.shortMessage || e?.message || String(e)).toLowerCase();
     if (msg.includes("invalid max-steps")) {
